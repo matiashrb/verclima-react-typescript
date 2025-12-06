@@ -1,0 +1,10 @@
+.alert {
+    padding: 1rem;
+    background-color: var(--primary);
+    color: var(--white);
+    border-radius: 1rem;
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+}
